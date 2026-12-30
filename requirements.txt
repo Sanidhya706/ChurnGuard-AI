@@ -1,8 +1,6 @@
+streamlit==1.69.0
 tensorflow==2.22.1
-pandas
+tensorboard==2.22.0
 numpy==2.2.6
-scikit-learn
-tensorboard
-matplotlib
-streamlit
-scikeras
+pandas==3.1.2
+scikit-learn==1.10.0
